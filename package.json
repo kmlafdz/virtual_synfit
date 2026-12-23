@@ -1,0 +1,14 @@
+{
+  "name": "virtual-gym-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Virtual Gym 3D Room Tour with VR, Gyro, Spatial Audio, and Multiplayer",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "start": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
+  }
+}
